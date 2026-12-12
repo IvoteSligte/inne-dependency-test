@@ -1,0 +1,4 @@
+struct TypeDefinition {
+    field: int
+    field2: bool
+}
