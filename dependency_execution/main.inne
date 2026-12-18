@@ -1,0 +1,7 @@
+global ONE_HUNDRED = calculate_number()
+
+func calculate_number() -> int {
+     return 10 * 10
+}
+
+print(ONE_HUNDRED)
